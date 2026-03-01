@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiPath | Level Up Your Skills</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --accent-blue: #38bdf8;
+            --accent-yellow: #fbbf24;
+            --text-white: #f8fafc;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            width: 100%;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--accent-blue);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn-start {
+            background-color: var(--accent-yellow);
+            color: #000;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-start:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(251, 191, 36, 0.5);
+        }
+
+        /* Bento Grid Section */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            width: 90%;
+            padding: 40px 0;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-5px);
+        }
+
+        .card.large {
+            grid-column: span 2;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent-blue);
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            opacity: 0.7;
+            line-height: 1.6;
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        /* Statistik Singkat */
+        .stats-bar {
+            background: var(--card-bg);
+            width: 100%;
+            padding: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item b {
+            display: block;
+            font-size: 1.2rem;
+            color: var(--accent-yellow);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .card.large { grid-column: span 1; }
+            .stats-bar { flex-direction: column; gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Don't Just Stay Online, Stay Ahead!</h1>
+        <p>Kesenjangan bukan lagi soal punya HP atau tidak, tapi soal tahu cara menggunakannya untuk masa depan.</p>
+        <a href="#" class="btn-start" onclick="alert('Kuis akan segera dimulai!')">Mulai Petualangan Digitalmu</a>
+    </header>
+
+    <div class="container">
+        <div class="card large">
+            <div class="icon">🚀</div>
+            <h3>Uji Nyali Digital: Cek Levelmu!</h3>
+            <p>Seberapa jago kamu navigasi di internet? Apakah kamu seorang Digital Ninja atau sekadar Digital Passenger? Ikuti kuis 1 menit ini dan dapatkan lencana eksklusifmu!</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔍</div>
+            <h3>Hoax Detector</h3>
+            <p>Temukan cara cepat membedakan berita asli dan palsu dalam hitungan detik. Jadilah pemutus rantai hoax!</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Digital Academy</h3>
+            <p>Tutorial singkat cara riset tugas, cari e-book gratis, dan pakai AI secara etis.</p>
+        </div>
+
+        <div class="card large">
+            <div class="icon">💬</div>
+            <h3>Pojok Suara Siswa</h3>
+            <p>Punya kesulitan akses internet atau bingung pakai aplikasi sekolah? Bagikan ceritamu di sini secara anonim dan temukan solusinya bersama teman-teman seperjuangan.</p>
+        </div>
+    </div>
+
+    <div class="stats-bar">
+        <div class="stat-item">
+            <b>90% Siswa</b>
+            Punya Akses HP
+        </div>
+        <div class="stat-item">
+            <b>Hanya 30%</b>
+            Tahu Cara Riset Valid
+        </div>
+        <div class="stat-item">
+            <b>Level Up!</b>
+            Ayo Atasi Kesenjangan Tingkat Kedua
+        </div>
+    </div>
+
+    <footer style="padding: 40px; opacity: 0.5; font-size: 0.8rem;">
+        &copy; 2026 DigiPath Project - Mengatasi Kesenjangan Digital SMA
+    </footer>
+
+</body>
+</html>
